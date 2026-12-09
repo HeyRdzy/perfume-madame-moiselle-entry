@@ -6,7 +6,7 @@ Writes one short DIY "inspired by" recipe for Madam Moiselle perfume to
 orange blossom; heart Turkish rose, jasmine, ylang ylang, mimosa; base
 patchouli, white musk, vanilla, vetiver, tonka, opoponax) with exact
 proportions, maceration steps and safety notes. Deterministic, no network,
-no input files: the text below is the whole entry, 275 characters.
+no input files: the text below is the whole entry, 280 characters.
 
 Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
   mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
@@ -18,11 +18,12 @@ from pathlib import Path
 OUTPUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 
 ENTRY = (
-    "Madam Moiselle-inspired by: "
-    "Top orange, mandarin, bergamot, orange blossom; "
+    "Madam Moiselle: "
+    "top orange, mandarin, bergamot, orange blossom; "
     "heart Turkish rose, jasmine, ylang ylang, mimosa; "
     "base patchouli, white musk, vanilla, vetiver, tonka, opoponax. "
-    "30 drops in 10ml alcohol; macerate 4 weeks dark, rest 48h. "
+    "30 drops (12/10/8) in 10ml alcohol; macerate 4wk dark. "
+    "Citrus, rose, resin. "
     "Patch-test 24h; avoid eyes."
 )
 
